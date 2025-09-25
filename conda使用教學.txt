@@ -1,0 +1,30 @@
+1. 檢視目前可用的虛擬環境
+conda env list
+
+2. 開啟Anaconda Prompt建立虛擬環境
+conda create -n 虛擬環境名稱-env python=版本 anaconda
+
+3. 切換虛擬環境
+conda activate 虛擬環境名稱-env
+
+4. 關閉虛擬環境
+conda deactivate 虛擬環境名稱-env
+
+5. 複製現有Python環境
+conda create -n 虛擬環境名稱 --clone root
+
+6. 查看目前所有的虛擬環境
+conda info -e
+
+7. 移除虛擬環境
+conda remove -n 虛擬環境名稱 --all
+
+
+1. 切換到要的虛擬環境
+conda activate 虛擬環境名稱-env
+
+2. 標記kernal，但要先安裝jupyter
+python -m ipykernel install --user --name myenv --display-name "Python (虛擬環境名稱)"
+
+開啟jupyter
+juypter notebook
